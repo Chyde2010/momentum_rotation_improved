@@ -5,7 +5,7 @@
 > Running in parallel with `momentum_rotation_test` to compare performance.
 > Updated automatically every day at 08:15 UTC via GitHub Actions.
 
-**Last updated:** 2026-11-27 18:08 UTC
+**Last updated:** 2026-11-30 21:19 UTC
 
 ---
 
@@ -21,7 +21,7 @@
 
 ## Current Market Regime
 
-**🔴 REDUCED — SPY below 200-SMA, 50% position sizes, rest in cash**
+**⚪ FULL — SPY above 200-SMA, full position sizes**
 
 The regime filter checks SPY against its 200-day moving average daily.
 When below, position sizes are halved and the rest is held in cash.
@@ -33,15 +33,15 @@ When below, position sizes are halved and the rest is held in cash.
 | Metric | Value |
 |--------|-------|
 | Starting NAV | $10,000.00 |
-| Current NAV | $8,946.31 |
-| Total return | -10.54% |
-| CAGR (annualised) | -24.59% |
-| Sharpe ratio | -1.938 |
+| Current NAV | $8,939.46 |
+| Total return | -10.61% |
+| CAGR (annualised) | -24.30% |
+| Sharpe ratio | -1.944 |
 | Max drawdown | -14.6% |
 | Total trades | 31 |
-| Days running | 144 |
+| Days running | 147 |
 | Last rebalance | 2026-11-02 |
-| Current regime | REDUCED |
+| Current regime | FULL |
 
 ---
 
@@ -49,11 +49,11 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Symbol | Entry Date | Entry Price | Current Price | Value | Unrealised | Composite Momentum |
 |--------|-----------|------------|--------------|-------|------------|-------------------|
-| TXN | 2026-10-01 | $279.45 | $281.85 | $1,691.10 | +0.9% | +44.19% |
-| MRK | 2026-10-01 | $144.91 | $141.43 | $1,555.73 | -2.4% | +45.01% |
-| AMGN | 2026-11-02 | $466.28 | $474.08 | $1,422.24 | +1.7% | +41.82% |
-| XOM | 2026-11-02 | $180.78 | $160.42 | $1,443.78 | -11.3% | +35.57% |
-| GILD | 2026-11-02 | $170.00 | $177.00 | $1,593.00 | +4.1% | +34.60% |
+| TXN | 2026-10-01 | $279.45 | $284.44 | $1,706.64 | +1.8% | +44.19% |
+| MRK | 2026-10-01 | $144.91 | $142.16 | $1,563.76 | -1.9% | +45.01% |
+| AMGN | 2026-11-02 | $466.28 | $466.52 | $1,399.56 | +0.1% | +41.82% |
+| XOM | 2026-11-02 | $180.78 | $161.50 | $1,453.50 | -10.7% | +35.57% |
+| GILD | 2026-11-02 | $170.00 | $175.06 | $1,575.54 | +3.0% | +34.60% |
 
 **Cash:** $1,240.46
 *(Cash above normal levels indicates regime filter is active)*
@@ -82,7 +82,6 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Date | NAV | Daily Return | Holdings | Regime |
 |------|-----|-------------|----------|--------|
-| 2026-11-16 | $9,061.63 | -0.14% | 5 | FULL |
 | 2026-11-17 | $9,005.42 | -0.62% | 5 | FULL |
 | 2026-11-18 | $8,850.10 | -1.72% | 5 | REDUCED |
 | 2026-11-19 | $8,672.15 | -2.01% | 5 | REDUCED |
@@ -92,6 +91,7 @@ When below, position sizes are halved and the rest is held in cash.
 | 2026-11-25 | $8,834.32 | -0.19% | 5 | REDUCED |
 | 2026-11-26 | $8,825.89 | -0.10% | 5 | REDUCED |
 | 2026-11-27 | $8,946.31 | +1.36% | 5 | REDUCED |
+| 2026-11-30 | $8,939.46 | -0.08% | 5 | FULL |
 
 
 ---
