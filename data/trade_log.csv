@@ -30,3 +30,9 @@ date,action,symbol,shares,price,value,reason,composite_momentum
 2026-11-02,BUY,AMGN,3,466.28,1398.84,Rebalance — top 5 composite (FULL regime),41.82
 2026-11-02,BUY,XOM,9,180.785,1627.07,Rebalance — top 5 composite (FULL regime),35.57
 2026-11-02,BUY,GILD,9,170.005,1530.05,Rebalance — top 5 composite (FULL regime),34.6
+2026-12-02,SELL,TXN,6,295.0,1770.0,Rebalance — dropped from top 5,44.19
+2026-12-02,SELL,MRK,11,141.1,1552.1,Rebalance — dropped from top 5,45.01
+2026-12-02,SELL,XOM,9,162.11,1458.99,Rebalance — dropped from top 5,35.57
+2026-12-02,BUY,BDX,7,213.43,1494.01,Rebalance — top 5 composite (FULL regime),36.22
+2026-12-02,BUY,REGN,1,977.83,977.83,Rebalance — top 5 composite (FULL regime),33.06
+2026-12-02,BUY,CSX,31,52.04,1613.24,Rebalance — top 5 composite (FULL regime),25.8
