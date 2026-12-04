@@ -1,9 +1,9 @@
 {
-  "nav": 9091.1,
+  "nav": 9150.94,
   "cash": 1936.47,
   "last_rebalance": "2026-12-02",
   "total_trades": 37,
   "start_date": "2026-07-06",
   "start_nav": 10000.0,
-  "regime": "FULL"
+  "regime": "REDUCED"
 }
