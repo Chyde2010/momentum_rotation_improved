@@ -5,7 +5,7 @@
 > Running in parallel with `momentum_rotation_test` to compare performance.
 > Updated automatically every day at 08:15 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-09 23:23 UTC
+**Last updated:** 2026-12-11 01:28 UTC
 
 ---
 
@@ -35,11 +35,11 @@ When below, position sizes are halved and the rest is held in cash.
 | Starting NAV | $10,000.00 |
 | Current NAV | $8,999.64 |
 | Total return | -10.00% |
-| CAGR (annualised) | -21.86% |
-| Sharpe ratio | -1.772 |
+| CAGR (annualised) | -21.61% |
+| Sharpe ratio | -1.767 |
 | Max drawdown | -14.6% |
 | Total trades | 37 |
-| Days running | 156 |
+| Days running | 158 |
 | Last rebalance | 2026-12-02 |
 | Current regime | REDUCED |
 
@@ -82,7 +82,6 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Date | NAV | Daily Return | Holdings | Regime |
 |------|-----|-------------|----------|--------|
-| 2026-11-25 | $8,834.32 | -0.19% | 5 | REDUCED |
 | 2026-11-26 | $8,825.89 | -0.10% | 5 | REDUCED |
 | 2026-11-27 | $8,946.31 | +1.36% | 5 | REDUCED |
 | 2026-11-30 | $8,939.46 | -0.08% | 5 | FULL |
@@ -92,6 +91,7 @@ When below, position sizes are halved and the rest is held in cash.
 | 2026-12-07 | $9,117.08 | -0.37% | 5 | REDUCED |
 | 2026-12-08 | $9,057.81 | -0.65% | 5 | REDUCED |
 | 2026-12-09 | $8,999.64 | -0.64% | 5 | REDUCED |
+| 2026-12-11 | $8,999.64 | +0.00% | 5 | REDUCED |
 
 
 ---
