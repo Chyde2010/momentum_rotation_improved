@@ -5,7 +5,7 @@
 > Running in parallel with `momentum_rotation_test` to compare performance.
 > Updated automatically every day at 08:15 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-18 14:57 UTC
+**Last updated:** 2026-12-21 17:51 UTC
 
 ---
 
@@ -33,13 +33,13 @@ When below, position sizes are halved and the rest is held in cash.
 | Metric | Value |
 |--------|-------|
 | Starting NAV | $10,000.00 |
-| Current NAV | $8,685.71 |
-| Total return | -13.14% |
-| CAGR (annualised) | -26.78% |
-| Sharpe ratio | -2.183 |
+| Current NAV | $8,734.97 |
+| Total return | -12.65% |
+| CAGR (annualised) | -25.46% |
+| Sharpe ratio | -2.091 |
 | Max drawdown | -14.6% |
 | Total trades | 37 |
-| Days running | 165 |
+| Days running | 168 |
 | Last rebalance | 2026-12-02 |
 | Current regime | REDUCED |
 
@@ -49,11 +49,11 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Symbol | Entry Date | Entry Price | Current Price | Value | Unrealised | Composite Momentum |
 |--------|-----------|------------|--------------|-------|------------|-------------------|
-| AMGN | 2026-11-02 | $466.28 | $470.56 | $1,411.68 | +0.9% | +29.92% |
-| GILD | 2026-11-02 | $170.00 | $154.07 | $1,386.63 | -9.4% | +32.21% |
-| BDX | 2026-12-02 | $213.43 | $207.69 | $1,453.79 | -2.7% | +36.22% |
-| REGN | 2026-12-02 | $977.83 | $1021.20 | $1,021.20 | +4.4% | +33.06% |
-| CSX | 2026-12-02 | $52.04 | $47.61 | $1,475.94 | -8.5% | +25.80% |
+| AMGN | 2026-11-02 | $466.28 | $472.30 | $1,416.90 | +1.3% | +29.92% |
+| GILD | 2026-11-02 | $170.00 | $155.97 | $1,403.78 | -8.2% | +32.21% |
+| BDX | 2026-12-02 | $213.43 | $207.44 | $1,452.12 | -2.8% | +36.22% |
+| REGN | 2026-12-02 | $977.83 | $1035.22 | $1,035.22 | +5.9% | +33.06% |
+| CSX | 2026-12-02 | $52.04 | $48.08 | $1,490.48 | -7.6% | +25.80% |
 
 **Cash:** $1,936.47
 *(Cash above normal levels indicates regime filter is active)*
@@ -82,7 +82,6 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Date | NAV | Daily Return | Holdings | Regime |
 |------|-----|-------------|----------|--------|
-| 2026-12-03 | $9,091.10 | +1.12% | 5 | FULL |
 | 2026-12-04 | $9,150.94 | +0.66% | 5 | REDUCED |
 | 2026-12-07 | $9,117.08 | -0.37% | 5 | REDUCED |
 | 2026-12-08 | $9,057.81 | -0.65% | 5 | REDUCED |
@@ -92,6 +91,7 @@ When below, position sizes are halved and the rest is held in cash.
 | 2026-12-16 | $8,774.64 | +0.00% | 5 | REDUCED |
 | 2026-12-17 | $8,662.64 | -1.28% | 5 | REDUCED |
 | 2026-12-18 | $8,685.71 | +0.27% | 5 | REDUCED |
+| 2026-12-21 | $8,734.97 | +0.57% | 5 | REDUCED |
 
 
 ---
