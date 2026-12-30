@@ -5,7 +5,7 @@
 > Running in parallel with `momentum_rotation_test` to compare performance.
 > Updated automatically every day at 08:15 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-29 16:29 UTC
+**Last updated:** 2026-12-30 16:00 UTC
 
 ---
 
@@ -21,7 +21,7 @@
 
 ## Current Market Regime
 
-**⚪ FULL — SPY above 200-SMA, full position sizes**
+**🔴 REDUCED — SPY below 200-SMA, 50% position sizes, rest in cash**
 
 The regime filter checks SPY against its 200-day moving average daily.
 When below, position sizes are halved and the rest is held in cash.
@@ -33,15 +33,15 @@ When below, position sizes are halved and the rest is held in cash.
 | Metric | Value |
 |--------|-------|
 | Starting NAV | $10,000.00 |
-| Current NAV | $8,943.32 |
-| Total return | -10.57% |
-| CAGR (annualised) | -20.67% |
-| Sharpe ratio | -1.712 |
+| Current NAV | $8,936.78 |
+| Total return | -10.63% |
+| CAGR (annualised) | -20.69% |
+| Sharpe ratio | -1.718 |
 | Max drawdown | -14.6% |
 | Total trades | 37 |
-| Days running | 176 |
+| Days running | 177 |
 | Last rebalance | 2026-12-02 |
-| Current regime | FULL |
+| Current regime | REDUCED |
 
 ---
 
@@ -49,11 +49,11 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Symbol | Entry Date | Entry Price | Current Price | Value | Unrealised | Composite Momentum |
 |--------|-----------|------------|--------------|-------|------------|-------------------|
-| AMGN | 2026-11-02 | $466.28 | $476.12 | $1,428.36 | +2.1% | +29.92% |
-| GILD | 2026-11-02 | $170.00 | $165.72 | $1,491.48 | -2.5% | +32.21% |
-| BDX | 2026-12-02 | $213.43 | $213.56 | $1,494.88 | +0.1% | +36.22% |
-| REGN | 2026-12-02 | $977.83 | $1044.30 | $1,044.30 | +6.8% | +33.06% |
-| CSX | 2026-12-02 | $52.04 | $49.93 | $1,547.83 | -4.0% | +25.80% |
+| AMGN | 2026-11-02 | $466.28 | $475.38 | $1,426.14 | +1.9% | +29.92% |
+| GILD | 2026-11-02 | $170.00 | $165.54 | $1,489.86 | -2.6% | +32.21% |
+| BDX | 2026-12-02 | $213.43 | $213.75 | $1,496.25 | +0.1% | +36.22% |
+| REGN | 2026-12-02 | $977.83 | $1040.54 | $1,040.54 | +6.4% | +33.06% |
+| CSX | 2026-12-02 | $52.04 | $49.92 | $1,547.52 | -4.1% | +25.80% |
 
 **Cash:** $1,936.47
 *(Cash above normal levels indicates regime filter is active)*
@@ -82,7 +82,6 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Date | NAV | Daily Return | Holdings | Regime |
 |------|-----|-------------|----------|--------|
-| 2026-12-16 | $8,774.64 | +0.00% | 5 | REDUCED |
 | 2026-12-17 | $8,662.64 | -1.28% | 5 | REDUCED |
 | 2026-12-18 | $8,685.71 | +0.27% | 5 | REDUCED |
 | 2026-12-21 | $8,734.97 | +0.57% | 5 | REDUCED |
@@ -92,6 +91,7 @@ When below, position sizes are halved and the rest is held in cash.
 | 2026-12-25 | $8,906.95 | +0.03% | 5 | FULL |
 | 2026-12-28 | $8,944.96 | +0.43% | 5 | FULL |
 | 2026-12-29 | $8,943.32 | -0.02% | 5 | FULL |
+| 2026-12-30 | $8,936.78 | -0.07% | 5 | REDUCED |
 
 
 ---
