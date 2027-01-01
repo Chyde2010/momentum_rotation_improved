@@ -5,7 +5,7 @@
 > Running in parallel with `momentum_rotation_test` to compare performance.
 > Updated automatically every day at 08:15 UTC via GitHub Actions.
 
-**Last updated:** 2026-12-31 16:19 UTC
+**Last updated:** 2027-01-01 16:36 UTC
 
 ---
 
@@ -33,14 +33,14 @@ When below, position sizes are halved and the rest is held in cash.
 | Metric | Value |
 |--------|-------|
 | Starting NAV | $10,000.00 |
-| Current NAV | $8,863.64 |
-| Total return | -11.36% |
-| CAGR (annualised) | -21.91% |
-| Sharpe ratio | -1.819 |
+| Current NAV | $8,850.80 |
+| Total return | -11.49% |
+| CAGR (annualised) | -22.04% |
+| Sharpe ratio | -1.833 |
 | Max drawdown | -14.6% |
-| Total trades | 37 |
-| Days running | 178 |
-| Last rebalance | 2026-12-02 |
+| Total trades | 40 |
+| Days running | 179 |
+| Last rebalance | 2027-01-01 |
 | Current regime | REDUCED |
 
 ---
@@ -49,13 +49,12 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Symbol | Entry Date | Entry Price | Current Price | Value | Unrealised | Composite Momentum |
 |--------|-----------|------------|--------------|-------|------------|-------------------|
-| AMGN | 2026-11-02 | $466.28 | $470.29 | $1,410.87 | +0.9% | +29.92% |
-| GILD | 2026-11-02 | $170.00 | $163.77 | $1,473.93 | -3.7% | +32.21% |
-| BDX | 2026-12-02 | $213.43 | $211.92 | $1,483.44 | -0.7% | +36.22% |
-| REGN | 2026-12-02 | $977.83 | $1030.79 | $1,030.79 | +5.4% | +33.06% |
-| CSX | 2026-12-02 | $52.04 | $49.30 | $1,528.14 | -5.3% | +25.80% |
+| AMGN | 2026-11-02 | $466.28 | $470.33 | $1,410.99 | +0.9% | +31.17% |
+| BDX | 2026-12-02 | $213.43 | $211.20 | $1,478.40 | -1.0% | +31.76% |
+| REGN | 2026-12-02 | $977.83 | $1026.73 | $1,026.73 | +5.0% | +39.21% |
+| HUM | 2027-01-01 | $439.60 | $439.60 | $439.60 | +0.0% | +36.09% |
 
-**Cash:** $1,936.47
+**Cash:** $4,495.08
 *(Cash above normal levels indicates regime filter is active)*
 
 ---
@@ -64,9 +63,6 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Date | Action | Symbol | Shares | Price | Value | Composite Momentum |
 |------|--------|--------|--------|-------|-------|-------------------|
-| 2026-11-02 | SELL | TMO | 2 | $685.83 | $1,371.66 | +27.66% |
-| 2026-11-02 | BUY | AMGN | 3 | $466.28 | $1,398.84 | +41.82% |
-| 2026-11-02 | BUY | XOM | 9 | $180.78 | $1,627.07 | +35.57% |
 | 2026-11-02 | BUY | GILD | 9 | $170.00 | $1,530.05 | +34.60% |
 | 2026-12-02 | SELL | TXN | 6 | $295.00 | $1,770.00 | +44.19% |
 | 2026-12-02 | SELL | MRK | 11 | $141.10 | $1,552.10 | +45.01% |
@@ -74,6 +70,9 @@ When below, position sizes are halved and the rest is held in cash.
 | 2026-12-02 | BUY | BDX | 7 | $213.43 | $1,494.01 | +36.22% |
 | 2026-12-02 | BUY | REGN | 1 | $977.83 | $977.83 | +33.06% |
 | 2026-12-02 | BUY | CSX | 31 | $52.04 | $1,613.24 | +25.80% |
+| 2027-01-01 | SELL | GILD | 9 | $163.84 | $1,474.56 | +32.21% |
+| 2027-01-01 | SELL | CSX | 31 | $49.15 | $1,523.65 | +25.80% |
+| 2027-01-01 | BUY | HUM | 1 | $439.60 | $439.60 | +36.09% |
 
 
 ---
@@ -82,7 +81,6 @@ When below, position sizes are halved and the rest is held in cash.
 
 | Date | NAV | Daily Return | Holdings | Regime |
 |------|-----|-------------|----------|--------|
-| 2026-12-18 | $8,685.71 | +0.27% | 5 | REDUCED |
 | 2026-12-21 | $8,734.97 | +0.57% | 5 | REDUCED |
 | 2026-12-22 | $8,780.95 | +0.53% | 5 | REDUCED |
 | 2026-12-23 | $8,826.57 | +0.52% | 5 | REDUCED |
@@ -92,6 +90,7 @@ When below, position sizes are halved and the rest is held in cash.
 | 2026-12-29 | $8,943.32 | -0.02% | 5 | FULL |
 | 2026-12-30 | $8,936.78 | -0.07% | 5 | REDUCED |
 | 2026-12-31 | $8,863.64 | -0.82% | 5 | REDUCED |
+| 2027-01-01 | $8,850.80 | -0.14% | 4 | REDUCED |
 
 
 ---

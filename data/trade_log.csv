@@ -36,3 +36,6 @@ date,action,symbol,shares,price,value,reason,composite_momentum
 2026-12-02,BUY,BDX,7,213.43,1494.01,Rebalance — top 5 composite (FULL regime),36.22
 2026-12-02,BUY,REGN,1,977.83,977.83,Rebalance — top 5 composite (FULL regime),33.06
 2026-12-02,BUY,CSX,31,52.04,1613.24,Rebalance — top 5 composite (FULL regime),25.8
+2027-01-01,SELL,GILD,9,163.84,1474.56,Rebalance — dropped from top 5,32.21
+2027-01-01,SELL,CSX,31,49.15,1523.65,Rebalance — dropped from top 5,25.8
+2027-01-01,BUY,HUM,1,439.6,439.6,Rebalance — top 5 composite (REDUCED regime),36.09
